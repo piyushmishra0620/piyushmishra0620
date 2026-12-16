@@ -166,8 +166,7 @@ Open to opportunities where I can apply my technical skills, solve real-world pr
 <h2 data-importer="text"   align="left">🏆Trophies</h2>
 
 ###
-<img src="https://raw.githubusercontent.com/piyushmishra0620/piyushmishra0620/trophy-output/trophy.svg?theme=dracula&column=-1&row=1&margin-w=8&margin-h=8&no-bg=false&no-frame=false&order=4" height="150" alt="trophy graph"  />
-
+<img src="https://trophy.ryglcloud.net/?username=piyushmishra0620&theme=tokyonight&no-bg=true&margin_w=15&row=1&column=7" alt="GitHub Trophies" width="97%" />
 <h2 data-importer="text" align="left" >🐍Contribution</h2>
 
 ###
