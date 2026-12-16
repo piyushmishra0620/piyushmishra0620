@@ -15,19 +15,37 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
-      - name: Generate trophy SVG
-        uses: Erik-Donath/github-profile-trophy@eb0893b31de06841663555d10aa43eb7cf27952f
+      - name: Check out profile repository
+        uses: actions/checkout@v6
+
+      - name: Check out trophy renderer
+        uses: actions/checkout@v6
         with:
-          username: ${{ github.repository_owner }}
-          file: dist/trophy.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
-          theme: radical
-          max-rows: "1"
-          margin-width: "8"
-          margin-height: "8"
+          repository: Erik-Donath/github-profile-trophy
+          ref: eb0893b31de06841663555d10aa43eb7cf27952f
+          path: .github/actions/github-profile-trophy
+          persist-credentials: false
+
+      - name: Set up Deno
+        uses: denoland/setup-deno@v2
+        with:
+          deno-version: 1.x
+
+      - name: Generate trophy SVG
+        env:
+          GITHUB_TOKEN1: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          deno run --allow-net --allow-env --allow-read --allow-write \
+            .github/actions/github-profile-trophy/render_svg.ts \
+            "${{ github.repository_owner }}" \
+            --file dist/trophy.svg \
+            --theme radical \
+            --rows 1 \
+            --margin-width 8 \
+            --margin-height 8
 
       - name: Publish trophy SVG
-        uses: crazy-max/ghaction-github-pages@v3.1.0
+        uses: crazy-max/ghaction-github-pages@v5.1.0
         with:
           target_branch: trophy-output
           build_dir: dist
