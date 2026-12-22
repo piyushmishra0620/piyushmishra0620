@@ -32,7 +32,8 @@ I'm **Piyush Mishra**, a Computer Science and Engineering undergraduate at **Vee
 
 ### 🌍 Open Source
 
-- **GirlScript Summer of Code (GSSoC '26) Contributor** **Social Winter of Code (SWoC'26) Contributor**
+- **GirlScript Summer of Code (GSSoC '26) Contributor**.
+- **Social Winter of Code (SWoC'26) Contributor**.
 - Actively contributing to open-source repositories and collaborating with developer communities.
   
 
@@ -150,6 +151,7 @@ Open to opportunities where I can apply my technical skills, solve real-world pr
 ### 🏆 Open Source Programs
 
 [![GSSoC](https://img.shields.io/badge/GSSoC'26-Contributor-FF6B35?style=for-the-badge)](https://gssoc.girlscript.tech/)
+![SWoC](https://img.shields.io/badge/SWoC-Contributor-blue)
 <h2 data-importer="text" align="left" >📊Github Stats</h2>
 
 ###
