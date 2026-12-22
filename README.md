@@ -151,7 +151,7 @@ Open to opportunities where I can apply my technical skills, solve real-world pr
 ### 🏆 Open Source Programs
 
 [![GSSoC](https://img.shields.io/badge/GSSoC'26-Contributor-FF6B35?style=for-the-badge)](https://gssoc.girlscript.tech/)
-![SWoC](https://img.shields.io/badge/SWoC-Contributor-blue)
+ ![SWoC](https://img.shields.io/badge/SWoC'26-Contributor-2563EB?style=for-the-badge)
 <h2 data-importer="text" align="left" >📊Github Stats</h2>
 
 ###
