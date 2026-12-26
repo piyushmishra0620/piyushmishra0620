@@ -136,7 +136,7 @@ Open to opportunities where I can apply my technical skills, solve real-world pr
     <td align="center">
       <img src="https://cdn.simpleicons.org/leetcode/FFA116" width="45"/>
       <br/>
-      <b>1648</b>
+      <b>1680</b>
     </td>
     <td align="center">
       <img src="https://cdn.simpleicons.org/codeforces/1F8ACB" width="45"/>
